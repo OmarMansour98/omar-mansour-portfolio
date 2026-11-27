@@ -1,0 +1,1 @@
+export default function ProjectCardCopy({title,description,level=2}:{title:string;description:string;level?:2|3}){const Heading=level===3?'h3':'h2';return <><Heading className="project-card-title">{title}</Heading><p className="project-card-description">{description}</p></>}

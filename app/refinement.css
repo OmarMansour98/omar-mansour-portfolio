@@ -1,0 +1,58 @@
+/* Spacing refinement of the existing portfolio. Preserve its layout and visual identity. */
+.personal{padding:72px 0 48px}
+.personal h1{margin:0 0 24px}
+.personal .intro-copy p{margin:0 0 16px}
+.personal .intro-copy p:last-of-type{margin-bottom:0}
+.intro-actions{margin-top:28px}
+.skill-strip{padding:16px 0 0;margin-bottom:56px}
+#work>.section-head{padding:0 0 24px}
+#work .showcase{margin-bottom:28px}
+#work .showcase:last-child{margin-bottom:0}
+.showcase-copy .eyebrow{margin:0 0 16px}
+.showcase-copy h2{margin:0 0 16px;line-height:1.16}
+.showcase-copy p{margin:0}
+.showcase-copy .case-button{margin-top:24px}
+.about{margin-top:88px;padding:64px 0 80px;border-top:1px solid var(--border);column-gap:10%;row-gap:32px;align-items:start}
+.about h2{margin:0 0 24px}
+.about p{margin:0 0 16px}
+.about p:last-child{margin-bottom:0}
+.contact{padding:56px;margin-bottom:48px}
+.contact h2{margin:0 0 20px}
+.contact>p{margin:0;max-width:650px}
+.contact-form{margin-top:32px;gap:24px;max-width:650px}
+.contact-fields{grid-template-columns:1fr;gap:24px}
+.contact-form label{gap:8px}
+.contact-form button{min-height:48px}
+.contact-form .contact-status{margin:0}
+.footer{padding-top:36px}
+@media(max-width:700px){
+ .personal{padding:48px 0 32px}
+ .personal h1{margin-bottom:20px}
+ .personal .intro-copy p{margin-bottom:16px}
+ .intro-actions{margin-top:24px}
+ .skill-strip{padding-top:12px;margin-bottom:40px}
+ #work>.section-head{padding-bottom:20px}
+ #work .showcase{margin-bottom:24px}
+ .showcase-copy .eyebrow{margin-bottom:12px}
+ .showcase-copy h2{margin-bottom:16px}
+ .showcase-copy .case-button{margin-top:20px}
+ .about{margin-top:56px;padding:40px 0 56px;row-gap:28px}
+ .about h2{margin:0 0 20px}
+ .contact{padding:32px 24px;margin-bottom:32px}
+ .contact h2{margin-bottom:20px}
+ .contact-form{margin-top:28px;gap:20px}
+ .contact-fields{gap:20px}
+}
+
+/* Give each case-study chapter a clear reading rhythm. */
+.case-chapter-clear{margin-bottom:100px}
+.case-chapter-clear>header{border-top:0;padding:0 0 26px}
+.case-chapter-clear .story-subsection{margin-bottom:44px}
+.case-chapter-clear .story-subsection:last-child{margin-bottom:0}
+.case-chapter-clear .story-subsection h3{margin:0 0 16px;font-size:23px;line-height:1.35;font-weight:600}
+.case-chapter-clear .story-body p:last-child{margin-bottom:0}
+.case-chapter-clear .story-body figure{margin-top:28px;margin-bottom:32px}
+@media(max-width:700px){.case-chapter-clear{margin-bottom:68px}.case-chapter-clear>header{padding-bottom:22px}.case-chapter-clear .story-subsection{margin-bottom:34px}.case-chapter-clear .story-subsection h3{font-size:21px}}
+
+.personal .intro-actions{gap:12px;justify-content:flex-start}
+.personal .intro-copy strong{font-weight:600}

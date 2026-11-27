@@ -1,0 +1,40 @@
+/* Shared type roles. Page-specific layouts use this same scale. */
+:root{
+ --type-family:Arial,Helvetica,sans-serif;
+ --type-case-title:clamp(40px,6vw,72px);
+ --type-section:clamp(32px,4vw,46px);
+ --type-subsection:23px;
+ --type-body:18px;
+ --type-caption:14px;
+ --type-heading-weight:650;
+ --type-body-leading:1.8;
+}
+body,button,input,textarea,select{font-family:var(--type-family)}
+.case-study .case-hero h1{font-size:var(--type-case-title);font-weight:var(--type-heading-weight);line-height:1.08;letter-spacing:-.035em}
+.case-study .case-hero p{font-size:21px;font-weight:400;line-height:1.65}
+.case-study :is(.case-overview,.draft-context,.draft-story,.draft-next,.visual-intro,.related-work)>h2,
+.case-study .case-chapter>header>h2,
+.case-study .case-section>h2,
+.case-study .more-selected-work>h2{font-size:var(--type-section);font-weight:var(--type-heading-weight);line-height:1.2;letter-spacing:-.025em;color:var(--foreground)}
+.case-study .case-chapter .story-subsection h3{font-size:var(--type-subsection);font-weight:600;line-height:1.35;letter-spacing:-.015em}
+.case-study :is(.story-body,.draft-context,.draft-story,.visual-intro) p,
+.case-study .case-overview .story-body p,
+.case-study .story-body :is(.story-bullets,.key-flows){font-size:var(--type-body);font-weight:400;line-height:var(--type-body-leading);color:var(--muted-foreground)}
+.case-study :is(.story-body,.draft-context,.draft-story) strong{font-weight:600;color:var(--foreground)}
+.case-study :is(.story-body,.draft-exhibit,.visual-gallery,.motion-gallery) figcaption{font-size:var(--type-caption);font-weight:400;line-height:1.6;color:var(--muted-foreground)}
+.case-study .facts{font-size:16px;font-weight:400;line-height:1.65}
+.case-study .facts b{font-size:12px;font-weight:600;line-height:1.5;letter-spacing:.06em}
+.case-chapter-nav a,.visual-nav a{font-size:14px;font-weight:600;line-height:1.5}
+.about h2,.contact h2{font-size:var(--type-section);font-weight:var(--type-heading-weight);line-height:1.2;letter-spacing:-.025em}
+.about p,.contact>p{font-size:var(--type-body);font-weight:400;line-height:var(--type-body-leading)}
+.showcase-copy h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;line-height:1.2;letter-spacing:-.025em}
+.showcase-copy p{font-size:var(--type-body);font-weight:400;line-height:1.65}
+@media(max-width:700px){
+ :root{--type-case-title:clamp(36px,10vw,52px);--type-section:30px;--type-subsection:21px;--type-body:17px;--type-body-leading:1.8}
+ .case-study .case-hero p{font-size:19px}
+}
+.case-study :is(.case-overview,.draft-context)>h2{margin:0 0 22px}
+
+:root{--type-project-title:clamp(28px,3.4vw,40px)}
+:is(.showcase-copy,.related-project-copy) .project-card-title{font-family:var(--type-family);font-size:var(--type-project-title);font-weight:600;line-height:1.2;letter-spacing:-.025em;margin:0 0 16px;color:#fff}
+:is(.showcase-copy,.related-project-copy) .project-card-description{font-family:var(--type-family);font-size:var(--type-body);font-weight:400;line-height:1.65;letter-spacing:normal;margin:0;color:#f2f5fa}

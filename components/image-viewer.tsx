@@ -6,7 +6,7 @@ export default function ImageViewer(){
  const [image,setImage]=useState<{src:string;alt:string}|null>(null);
  useEffect(()=>{
   function open(event:MouseEvent){
-   const link=(event.target as Element).closest<HTMLAnchorElement>('.story-body figure a:has(img), .visual-gallery figure a:has(img)');
+   const link=(event.target as Element).closest<HTMLAnchorElement>('.story-body figure a:has(img), .draft-exhibit a:has(img), .visual-gallery figure a:has(img)');
    if(!link||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
    event.preventDefault();opener.current=link;
    setImage({src:link.href,alt:link.querySelector('img')?.alt||'Project image'});
