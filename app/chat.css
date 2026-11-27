@@ -1,0 +1,23 @@
+/* Chat uses the same form controls and type family as the portfolio. */
+.chat-panel[data-slot="sheet-content"]{border:0;box-shadow:-12px 0 48px #08182f29;min-height:0}
+.dark .chat-panel[data-slot="sheet-content"]{box-shadow:-12px 0 48px #0006}
+.chat-panel .chat-heading{padding:24px 56px 22px 24px}
+.chat-panel [data-slot="sheet-title"]{font-family:var(--type-family);line-height:1.35;letter-spacing:-.015em}
+.chat-panel [data-slot="sheet-description"]{font-size:14px;line-height:1.6;margin-top:6px}
+.chat-panel .chat-log{min-height:0;padding:24px;gap:16px}
+.chat-panel .bubble{font-size:15px;line-height:1.7;padding:16px}
+.chat-panel .suggestions{gap:8px;padding:0 24px 16px}
+.chat-panel .suggestions button{font-size:14px;line-height:1.5;font-weight:400;padding:8px 12px;border:1px solid var(--border);border-radius:20px;background:var(--card);color:var(--foreground)}
+.chat-panel .suggestions button:hover{background:var(--secondary);border-color:var(--primary)}
+.contact-form input,.contact-form textarea,.chat-panel .chat-form input{font-family:var(--type-family);font-size:16px;font-weight:400;line-height:1.5;padding:12px 14px;border:1px solid var(--border);border-radius:8px;background:var(--background);color:var(--foreground)}
+.chat-panel .chat-form{padding:20px 24px 12px;gap:10px;align-items:stretch}
+.chat-panel .chat-form input{min-width:0;flex:1}
+.chat-panel .chat-form button{font-size:16px;line-height:1.5;font-weight:600;padding:12px 18px;border:0;border-radius:8px;background:var(--primary);color:var(--primary-foreground)}
+.chat-panel .chat-form button:disabled{opacity:.5;cursor:default}
+.chat-panel .chat-note{margin:0 24px 20px;font-size:12px;line-height:1.5}
+@media(max-width:480px){.chat-panel .chat-heading{padding-left:20px}.chat-panel .chat-log{padding:20px}.chat-panel .suggestions{padding-inline:20px}.chat-panel .chat-form{padding-inline:20px}.chat-panel .chat-note{margin-inline:20px}}
+
+:root{--ease-out:cubic-bezier(.23,1,.32,1)}
+.chat-panel .chat-form input::placeholder{opacity:1;transition:opacity 350ms ease-in-out}
+.chat-panel .chat-form input[data-example-hidden="true"]::placeholder{opacity:0}
+@media(prefers-reduced-motion:reduce){.chat-panel .chat-form input::placeholder{transition:none}}

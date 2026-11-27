@@ -5,7 +5,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "In Q3 2024, while conducting usability tests with focus groups, one metric I analyzed was the total journey duration—the time from a user's first interaction to a successful booking. The results revealed a significant gap in journey times between guest users and logged-in patients. Both groups experienced frustration, with completion times exceeding our target. This highlighted a major opportunity to enhance the platform's most crucial flow: the patient booking experience."
+          "text": "In Q3 2024, while conducting usability tests with focus groups, one metric I analyzed was the total journey duration, the time from a user's first interaction to a successful booking. The results revealed a significant gap in journey times between guest users and logged-in patients. Both groups experienced frustration, with completion times exceeding our target. This highlighted a major opportunity to enhance the platform's most crucial flow: the patient booking experience."
         }
       ]
     },
@@ -73,7 +73,7 @@
         },
         {
           "type": "text",
-          "text": "Homepage search bar—before"
+          "text": "Homepage search bar: before"
         },
         {
           "type": "text",
@@ -101,7 +101,7 @@
         },
         {
           "type": "text",
-          "text": "Buttons: At the end of the search bar were three identically styled buttons: search, more filters, and reset. Not only were they unlabeled (relying on hover tooltips), but the most important button—search—was placed first, followed by the less critical ones. Considering the serial position effect, I wondered whether the search button should be more prominent and placed last to guide users naturally through the flow."
+          "text": "Buttons: At the end of the search bar were three identically styled buttons: search, more filters, and reset. Not only were they unlabeled (relying on hover tooltips), but the most important button, Search, was placed first, followed by the less critical ones. Considering the serial position effect, I wondered whether the search button should be more prominent and placed last to guide users naturally through the flow."
         },
         {
           "type": "text",
@@ -122,7 +122,7 @@
         },
         {
           "type": "text",
-          "text": "Search results page—before"
+          "text": "Search results page: before"
         },
         {
           "type": "text",
@@ -160,7 +160,7 @@
         },
         {
           "type": "text",
-          "text": "Booking page—before"
+          "text": "Booking page: before"
         },
         {
           "type": "text",
@@ -259,7 +259,7 @@
         },
         {
           "type": "text",
-          "text": "Homepage search bar—after"
+          "text": "Homepage search bar: after"
         }
       ]
     },
@@ -280,7 +280,7 @@
         },
         {
           "type": "text",
-          "text": "Search results page—after"
+          "text": "Search results page: after"
         }
       ]
     },
@@ -306,7 +306,7 @@
         },
         {
           "type": "text",
-          "text": "Booking page—after"
+          "text": "Booking page: after"
         },
         {
           "type": "text",
@@ -314,7 +314,7 @@
         },
         {
           "type": "text",
-          "text": "At the top of the page, I added an appointment summary that displays the provider’s details and the selected time slot. Below that, I stacked the fields vertically, grouping them into sections based on the type of information (e.g., personal information and appointment details). Since mobile numbers are now collected and verified during sign-up, the mobile number field is pre-filled, and we no longer ask new users to verify their email. This means most fields are already filled in by the time users reach the booking page. For most patients, it’s as simple as reviewing the summary and hitting “Book Appointment”—done!"
+          "text": "At the top of the page, I added an appointment summary that displays the provider’s details and the selected time slot. Below that, I stacked the fields vertically, grouping them into sections based on the type of information (e.g., personal information and appointment details). Since mobile numbers are now collected and verified during sign-up, the mobile number field is pre-filled, and we no longer ask new users to verify their email. This means most fields are already filled in by the time users reach the booking page. For most patients, it’s as simple as reviewing the summary and hitting “Book Appointment”, done!"
         },
         {
           "type": "text",
@@ -405,7 +405,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Removing non-essential fields (e.g., virtual visit checkbox, confirm password) and simplifying the UI significantly improved the user experience. Users don’t need every option upfront—they just want to complete their task efficiently."
+          "text": "Removing non-essential fields (e.g., virtual visit checkbox, confirm password) and simplifying the UI significantly improved the user experience. Users don’t need every option upfront, they just want to complete their task efficiently."
         }
       ]
     },
@@ -443,7 +443,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "When I joined Vosita, the design files were scattered between Adobe XD and Figma, with most of the work in XD. The team had recently decided to switch to Figma, so newer files were there, but the transition was messy. Since the company had relied heavily on freelancers for UX work before I came on board, files had passed through many hands, leaving things disorganized. Components, auto-layout, and grids were nowhere to be found—everything was manually grouped and placed, making the files a tangled mess."
+          "text": "When I joined Vosita, the design files were scattered between Adobe XD and Figma, with most of the work in XD. The team had recently decided to switch to Figma, so newer files were there, but the transition was messy. Since the company had relied heavily on freelancers for UX work before I came on board, files had passed through many hands, leaving things disorganized. Components, auto-layout, and grids were nowhere to be found, everything was manually grouped and placed, making the files a tangled mess."
         }
       ]
     },
@@ -452,7 +452,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Without a design system or style guide, inconsistencies were everywhere. Navigation bars, buttons, input fields, headers, footers, breakpoints, margins, border radii, typefaces—you name it—all looked different from page to page. Even basic elements like font weights, colors, sizes, and spacing didn’t match. Global changes were impossible because nothing was tied to components. For important changes, I had to go through all the relevant instances and update them individually. It was clear: Vosita desperately needed a design system and a shared library."
+          "text": "Without a design system or style guide, inconsistencies were everywhere. Navigation bars, buttons, input fields, headers, footers, breakpoints, margins, border radii, typefaces, you name it, all looked different from page to page. Even basic elements like font weights, colors, sizes, and spacing didn’t match. Global changes were impossible because nothing was tied to components. For important changes, I had to go through all the relevant instances and update them individually. It was clear: Vosita desperately needed a design system and a shared library."
         }
       ]
     },
@@ -461,7 +461,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "The color palette was another issue. The only consistent colors were Vosita’s green and orange, pulled from the logo. But even these had slight hex code variations, likely because previous designers used the eyedropper tool on logo images. Beyond that, colors were a mess—20+ shades of gray for disabled buttons, 10 reds for errors, 10 greens for buttons, and so on."
+          "text": "The color palette was another issue. The only consistent colors were Vosita’s green and orange, pulled from the logo. But even these had slight hex code variations, likely because previous designers used the eyedropper tool on logo images. Beyond that, colors were a mess, 20+ shades of gray for disabled buttons, 10 reds for errors, 10 greens for buttons, and so on."
         },
         {
           "type": "image",
@@ -496,7 +496,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Finally, Vosita was already a massive project, catering to patients, independent providers, and medical groups. With features like virtual visits, tiered pricing, and apps for iOS and Android, the platform was massive—and massively inconsistent. On top of that, Vosita was racing to catch up to competitors who’d been in the game for nearly two decades."
+          "text": "Finally, Vosita was already a massive project, catering to patients, independent providers, and medical groups. With features like virtual visits, tiered pricing, and apps for iOS and Android, the platform was massive, and massively inconsistent. On top of that, Vosita was racing to catch up to competitors who’d been in the game for nearly two decades."
         }
       ]
     },
@@ -514,7 +514,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "The first step was migrating everything from Adobe XD to Figma. The project was divided into six files: Provider Flows, Patient Flows, Group Flows, Admin Flows, Informational Pages, and the Mobile App (which included provider, patient, and group flows). I began by comparing versions between Figma and XD, consolidating duplicates, and creating clear naming conventions for each flow. I also organized the files and documented their states—whether they reflected the current production version, were works in progress (WIP), or were outdated and obsolete. To make the design files more accessible, I created a wiki on Azure with links to all the design files. This allowed the development team, QA, BA, and other stakeholders to quickly access the latest designs. By the end of this process, everything was successfully moved to Figma and documented in the wiki. While the transferred files still needed cleanup, having everything in one place was a major milestone."
+          "text": "The first step was migrating everything from Adobe XD to Figma. The project was divided into six files: Provider Flows, Patient Flows, Group Flows, Admin Flows, Informational Pages, and the Mobile App (which included provider, patient, and group flows). I began by comparing versions between Figma and XD, consolidating duplicates, and creating clear naming conventions for each flow. I also organized the files and documented their states: whether they reflected the current production version, were works in progress (WIP), or were outdated and obsolete. To make the design files more accessible, I created a wiki on Azure with links to all the design files. This allowed the development team, QA, BA, and other stakeholders to quickly access the latest designs. By the end of this process, everything was successfully moved to Figma and documented in the wiki. While the transferred files still needed cleanup, having everything in one place was a major milestone."
         }
       ]
     },
@@ -523,7 +523,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Next, I tackled the inconsistencies in the design system. The color palette was a mess—Vosita’s green and orange were the primary colors, but their hex codes varied slightly across files. Text colors alternated between navy blue and black, and there were multiple shades of red, gray, and other colors used inconsistently. Typography was equally chaotic, with Poppins used on the website but random sans-serif fonts in marketing materials and the mobile app. Font sizes, weights, and spacing varied wildly from page to page."
+          "text": "Next, I tackled the inconsistencies in the design system. The color palette was inconsistent. Vosita’s green and orange were the primary colors, but their hex codes varied slightly across files. Text colors alternated between navy blue and black, and there were multiple shades of red, gray, and other colors used inconsistently. Typography was equally chaotic, with Poppins used on the website but random sans-serif fonts in marketing materials and the mobile app. Font sizes, weights, and spacing varied wildly from page to page."
         }
       ]
     },
@@ -592,11 +592,11 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Next, I began building components using Atomic Design principles. I started with atoms—basic elements like input fields, dropdown menus, buttons, radio buttons, toggles, tab buttons, icons, scroll bars, checkboxes, and dividers. These atoms formed the building blocks of the design system."
+          "text": "Next, I began building components using Atomic Design principles. I started with atoms: basic elements like input fields, dropdown menus, buttons, radio buttons, toggles, tab buttons, icons, scroll bars, checkboxes, and dividers. These atoms formed the building blocks of the design system."
         },
         {
           "type": "text",
-          "text": "From there, I combined atoms into molecules—small, functional groups of UI elements. For example, a search form molecule included a form label, search input, and button. The next level was organisms—larger, more complex components like headers, footers, and pagination modules. While I didn’t have every component figured out from the start, I had enough to begin cleaning up the files and linking everything to tokens and components."
+          "text": "From there, I combined atoms into molecules: small, functional groups of UI elements. For example, a search form molecule included a form label, search input, and button. The next level was organisms: larger, more complex components like headers, footers, and pagination modules. While I didn’t have every component figured out from the start, I had enough to begin cleaning up the files and linking everything to tokens and components."
         },
         {
           "type": "image",
@@ -613,11 +613,11 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Finally, I created templates—page-level layouts that brought components together and defined the underlying content structure. For example, pages like Terms, Privacy Policy, Contact, and Pricing shared the same basic design, differing only in content. By creating a template for these, I saved significant time and made global changes much easier. Similarly, patient, provider, and group profiles followed the same structure, so I built a template for those. Public profiles for providers and groups also shared a common layout, as did the dashboards for patients, providers, and groups. These templates not only streamlined the design process but also ensured consistency across the platform."
+          "text": "Finally, I created templates: page-level layouts that brought components together and defined the underlying content structure. For example, pages like Terms, Privacy Policy, Contact, and Pricing shared the same basic design, differing only in content. By creating a template for these, I saved significant time and made global changes much easier. Similarly, patient, provider, and group profiles followed the same structure, so I built a template for those. Public profiles for providers and groups also shared a common layout, as did the dashboards for patients, providers, and groups. These templates not only streamlined the design process but also ensured consistency across the platform."
         },
         {
           "type": "text",
-          "text": "This approach—starting with atoms, building up to molecules and organisms, and finally creating templates—allowed me to systematically clean up the files while maintaining flexibility for future updates. It was a balancing act, but one that ultimately brought order to the chaos and set the stage for a scalable, cohesive design system."
+          "text": "Starting with atoms, then building molecules, organisms and templates allowed me to systematically clean up the files while maintaining flexibility for future updates. It was a balancing act, but one that ultimately brought order to the chaos and set the stage for a scalable, cohesive design system."
         },
         {
           "type": "image",
@@ -724,7 +724,7 @@
         },
         {
           "type": "text",
-          "text": "Provider Profile—before"
+          "text": "Provider Profile: before"
         },
         {
           "type": "text",

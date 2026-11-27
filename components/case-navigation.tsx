@@ -1,7 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 
-export default function CaseNavigation({chapters}:{chapters:{title:string}[]}) {
+export default function CaseNavigation({chapters}:{chapters:{title:string;id?:string}[]}) {
  const nav=useRef<HTMLElement>(null);
  const [active,setActive]=useState(-1);
  useEffect(()=>{
@@ -9,7 +9,7 @@ export default function CaseNavigation({chapters}:{chapters:{title:string}[]}) {
   if(!element)return;
   const header=document.querySelector<HTMLElement>('.site-header');
   const main=element.closest('main');
-  const sections=chapters.map((_,i)=>document.getElementById('chapter-'+i));
+  const sections=chapters.map((chapter,i)=>document.getElementById(chapter.id??('chapter-'+i)));
   let frame=0;
   const update=()=>{
    frame=0;
@@ -36,5 +36,5 @@ export default function CaseNavigation({chapters}:{chapters:{title:string}[]}) {
   const track=link?.parentElement;
   if(link&&track)track.scrollTo({left:link.offsetLeft-track.offsetLeft-(track.clientWidth-link.offsetWidth)/2,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
  },[active]);
- return <nav ref={nav} className="case-chapter-nav" aria-label="Explore the case study"><div>{chapters.map((chapter,i)=><a key={i} href={'#chapter-'+i} aria-current={active===i?'location':undefined}>{chapter.title}</a>)}</div></nav>;
+ return <nav ref={nav} className="case-chapter-nav" aria-label="Explore the case study"><div>{chapters.map((chapter,i)=><a key={i} href={'#'+(chapter.id??('chapter-'+i))} aria-current={active===i?'location':undefined}>{chapter.title}</a>)}</div></nav>;
 }
