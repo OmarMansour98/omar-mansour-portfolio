@@ -10,9 +10,9 @@ import MobileCase from '@/components/mobile-case';
 
 export const routes = ['/', '/visual-work/', '/work/mobile/', ...Object.keys(projects).map(slug => '/work/' + slug + '/')];
 export function titleFor(path: string) {
-  if(path.startsWith('/work/mobile'))return 'Vosita mobile app redesign — Omar Mansour';
+  if(path.startsWith('/work/mobile'))return 'Vosita mobile app redesign - Omar Mansour';
   const slug = path.split('/')[2];
-  return (projects[slug]?.title || (path.startsWith('/visual-work') ? 'Brand & Motion' : path === '/' ? 'Product & UX Designer' : 'Page not found')) + ' â€” Omar Mansour';
+  return (projects[slug]?.title || (path.startsWith('/visual-work') ? 'Brand & Motion' : path === '/' ? 'Product & UX Designer' : 'Page not found')) + ' - Omar Mansour';
 }
 export default function App({ path }: { path: string }) {
   const slug = path.split('/')[2];
